@@ -166,7 +166,7 @@ jobs:
 
       # Interaktiv-Modus (kein prompt): Die Action reagiert auf den Befehl, legt einen Fortschrittskommentar an,
       # nimmt nur Kommentare des Owners als Kontext und pusht auf den Branch des PR.
-      - uses: anthropics/claude-code-action@4fa93a88de49bbef68b10eb15aabedf28ca0e1ed # v1.0.271
+      - uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298
         env:
           GH_TOKEN: ${{ secrets.AGENT_GITHUB_TOKEN }}
         with:
